@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TASKS [To-Do-List]</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+  <h1>TASK<span>S</span></h1>
+  <div id="stats"></div>
+</header>
+
+<section id="input-section">
+  <div id="input-row">
+    <input id="task-input" type="text" placeholder="What needs to be done?" maxlength="200" autocomplete="off"/>
+    <button id="add-btn">+ Add</button>
+  </div>
+</section>
+
+<div id="filter-bar">
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="active">Active</button>
+  <button class="filter-btn" data-filter="done">Done</button>
+  <button id="clear-done">Clear Done</button>
+</div>
+
+<ul id="task-list"></ul>
+<div id="empty-state">
+  <span class="big">✓</span>
+  Nothing here.<br>Add a task above to get started.
+</div>
+
+<footer>
+  <span>💾 Auto-saved to localStorage</span>
+  <span>Double-click task to edit · Drag to reorder</span>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
